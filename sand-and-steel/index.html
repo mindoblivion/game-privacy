@@ -36,7 +36,7 @@
 <p>No analytics. No advertising. No tracking. Your data is never sold, rented, or shared for marketing, and there is nothing in the game that reports on how you play.</p>
 <p>The only third parties involved are Google Firebase, which handles signing in, and Google Drive, which holds the backup you ask for (below). Data sent to Firebase is encrypted in transit (HTTPS).</p>
 <h2>Where your game saves live</h2>
-<p>Your gladiator, your progress, and your settings are stored on your own device, in the app's local storage. They are not uploaded anywhere by themselves.</p>
+<p>Your gladiator, your progress, and your settings are stored on your own device, in the app's local storage. Android automatic cloud backup is disabled for the app, so Android does not automatically upload this app data to cloud backup.</p>
 <p>A cloud backup is created only when you tap the backup button, and it is written to your own Google Drive, under your Google account, at your direction. It is your file: we keep no copy of it. The game asks Google only for access to files it created itself (the <code>drive.file</code> scope), so it cannot see the rest of your Drive; it reads the backup only when you tap restore.</p>
 <h2>How long we keep it</h2>
 <p>We keep your account details — the email address, display name, profile photo URL, and user IDs your sign-in gives us — for as long as your account exists, and no longer. Deleting your account deletes the account itself, and it deletes the Google Drive backup only if you tick that option when you confirm, because that file is yours and we ask rather than assume. Saves on your device stay on your device until you erase them in the app or clear the app's data.</p>
